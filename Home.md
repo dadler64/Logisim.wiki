@@ -4,4 +4,4 @@ Welcome to the Logisim wiki!
 * [[The Guide to Being a Logisim User]]
 * [[Library Reference]]
 * [[Q & A]]
-* [[Links]]
+* [[Related Links]]
